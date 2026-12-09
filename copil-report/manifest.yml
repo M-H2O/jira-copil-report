@@ -1,3 +1,6 @@
+permissions:
+  scopes:
+    - read:jira-work
 modules:
   jira:globalPage:
     - key: copil-report-hello-world-global-page
